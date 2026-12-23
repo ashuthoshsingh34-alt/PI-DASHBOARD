@@ -1,22 +1,22 @@
 # PI-DASHBOARD
-# Madhav Ecommerce Sales Dashboard 📊
+# Madhav Ecommerce Sales Dashboard 
 
-## 📌 Project Overview
+##  Project Overview
 The Madhav Ecommerce Sales Dashboard is an interactive data visualization project developed using Microsoft Power BI. It provides insights into e-commerce sales, profit, quantity, payment methods, product categories, and monthly performance.
 
 The dashboard helps understand business performance through interactive charts, KPIs, and visual reports.
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 - Microsoft Power BI
 - Power Query
 - DAX (Data Analysis Expressions)
 - Data Visualization
 
-## 📊 Dashboard Preview
+##  Dashboard Preview
 
 ![Madhav Ecommerce Sales Dashboard](Screenshots/dashboard.webp)
 
-## 📈 Key Performance Indicators (KPIs)
+##  Key Performance Indicators (KPIs)
 
 | Metric | Value |
 |---|---:|
@@ -24,7 +24,7 @@ The dashboard helps understand business performance through interactive charts, 
 | Total Quantity | 6K |
 | Total Sales Amount | 438K |
 
-## 📉 Dashboard Insights
+##  Dashboard Insights
 
 ### 1. Monthly Profit Analysis
 Visualizes profit performance across all 12 months.
@@ -54,14 +54,14 @@ Compares profit across:
 - Accessories
 - Tables
 
-## 🎯 Project Objectives
+##  Project Objectives
 - Analyze e-commerce sales performance.
 - Understand customer payment preferences.
 - Identify profitable product categories.
 - Compare monthly profit trends.
 - Visualize state-wise sales performance.
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 Madhav-Ecommerce-Sales/
@@ -77,7 +77,7 @@ Madhav-Ecommerce-Sales/
 └── README.md
 ```
 
-## 💡 Skills Demonstrated
+##  Skills Demonstrated
 - Data Cleaning
 - Data Analysis
 - Power BI Dashboard Development
@@ -85,7 +85,7 @@ Madhav-Ecommerce-Sales/
 - Business Intelligence
 - DAX
 
-## 👨‍💻 Author
+##  Author
 Created as a Data Analytics Portfolio Project using Microsoft Power BI.
 
 **Project:** Madhav Ecommerce Sales Dashboard
